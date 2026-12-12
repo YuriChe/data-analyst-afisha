@@ -24,6 +24,7 @@ env/
 to_edit_shablon copy.ipynb
 
 # Черновики и бэкапы (остаются только локально)
+archive/
 afisha_eda_v2.ipynb.bak
 describe.ipynb
 eda-afisha-fin.ipynb
