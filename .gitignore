@@ -22,3 +22,10 @@ env/
 # Jupyter
 *.ipynb_metadata/
 to_edit_shablon copy.ipynb
+
+# Черновики и бэкапы (остаются только локально)
+afisha_eda_v2.ipynb.bak
+describe.ipynb
+eda-afisha-fin.ipynb
+eda-afisha.py
+to_edit_shablon.ipynb
